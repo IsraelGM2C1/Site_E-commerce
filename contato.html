@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — 3legant</title>
+    <link rel="stylesheet" href="contato.css" />
+</head>
+
+<body>
+
+    <!-- ===== HEADER (mesmo do projeto) ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html" aria-label="Ir para a home">3legant.</a>
+
+            <nav class="main-nav" aria-label="Navegação principal">
+                <a href="index.html">Home</a>
+                <a href="produtos.html">Shop</a>
+                <a href="aboutUs.html">About Us</a>
+                <a href="contact.html" aria-current="page">Contact Us</a>
+            </nav>
+
+            <div class="header-icons" aria-hidden="true">
+                <a href="#" class="icon">🔍</a>
+                <a href="#" class="icon">🛒</a>
+                <a href="#" class="icon">👤</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="contact-hero">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="breadcrumb">
+                <a href="index.html">Home</a> <span>›</span> <span>Contact</span>
+            </nav>
+            <h1>Contact Us</h1>
+            <p class="hero-sub">Estamos aqui para ajudar — fale com a nossa equipe.</p>
+        </div>
+    </section>
+
+    <!-- ===== BLOCO: INFORMAÇÕES RÁPIDAS ===== -->
+    <section class="contact-cards">
+        <div class="container contact-cards-grid">
+            <article class="c-card">
+                <div class="c-icon">📞</div>
+                <h3>Telefone</h3>
+                <p>+55 (31) 0000-0000</p>
+                <small>Seg–Sex, 9h–18h</small>
+            </article>
+
+            <article class="c-card">
+                <div class="c-icon">✉️</div>
+                <h3>Email</h3>
+                <p>support@3legant.com</p>
+                <small>Resposta em até 24h úteis</small>
+            </article>
+
+            <article class="c-card">
+                <div class="c-icon">📍</div>
+                <h3>Endereço</h3>
+                <p>Av. Exemplo, 123 — Belo Horizonte, MG</p>
+                <small>Atendimento presencial com agendamento</small>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== FORMULÁRIO + MAPA ===== -->
+    <section class="contact-main">
+        <div class="container contact-grid">
+
+            <!-- Form -->
+            <form class="contact-form" id="contactForm" novalidate>
+                <h2>Envie uma mensagem</h2>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="name">Nome completo</label>
+                        <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                        <span class="error" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+                        <span class="error" aria-live="polite"></span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="subject">Assunto</label>
+                        <input type="text" id="subject" name="subject" placeholder="Ex.: Dúvida sobre um pedido"
+                            required>
+                        <span class="error" aria-live="polite"></span>
+                    </div>
+                    <div class="form-field">
+                        <label for="order">Nº do pedido <small>(opcional)</small></label>
+                        <input type="text" id="order" name="order" placeholder="#12345">
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="message">Mensagem</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Conte-nos como podemos ajudar"
+                        required></textarea>
+                    <span class="error" aria-live="polite"></span>
+                </div>
+
+                <label class="form-check">
+                    <input type="checkbox" id="consent" required>
+                    <span>Concordo em ser contatado por e-mail conforme a <a href="#">Política de
+                            Privacidade</a>.</span>
+                </label>
+
+                <button type="submit" class="btn-primary">Enviar</button>
+
+                <p class="form-success" role="status" hidden>
+                    ✅ Mensagem enviada! Nossa equipe retornará em breve.
+                </p>
+            </form>
+
+            <!-- Mapa / Placeholder -->
+            <aside class="contact-map" aria-label="Mapa e atendimento">
+                <div class="map-embed">
+                    <!-- Substitua o src abaixo pelo embed do Google Maps da sua empresa -->
+                    <iframe title="Localização 3legant"
+                        src="https://maps.google.com/maps?q=Belo%20Horizonte&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <div class="visit-box">
+                    <h3>Visite-nos</h3>
+                    <p>Agende um horário para conhecer nossos produtos presencialmente.</p>
+                    <a class="visit-btn" href="tel:+553100000000">Agendar por telefone</a>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- ===== FAQ (opcional) ===== -->
+    <section class="contact-faq">
+        <div class="container">
+            <h2>Perguntas frequentes</h2>
+
+            <details class="faq-item">
+                <summary>Qual o prazo de resposta do suporte?</summary>
+                <p>Normalmente respondemos em até 24 horas úteis. Em períodos de alta demanda, pode levar um pouco mais.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Como acompanhar meu pedido?</summary>
+                <p>Você receberá o código de rastreio por e-mail. Em caso de dúvidas, informe o número do pedido no
+                    formulário.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Posso trocar ou devolver um produto?</summary>
+                <p>Sim. Consulte nossa política de trocas e devoluções e abra um chamado pelo formulário.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER + FOOTER (mesmo do template) ===== -->
+    <section class="newsletter">
+        <div class="container newsletter-inner">
+            <div class="newsletter-image">
+            </div>
+            <div class="newsletter-content">
+                <h2>Join Our Newsletter</h2>
+                <p>Sign up for deals, new products and promotions</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">Signup</button>
+                </form>
+            </div>
+            <div class="newsletter-image">
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="logo">3legant.</a>
+                <span>Headphone Store</span>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="#">Home</a>
+                <a href="#">Shop</a>
+                <a href="#">Product</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact Us</a>
+            </nav>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>Copyright © 2023 3legant. All rights reserved</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+            <div class="footer-social">
+                <a href="#">📷</a>
+                <a href="#">🐦</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Validação leve (opcional, sem dependências) -->
+    <script>
+        const form = document.getElementById('contactForm');
+        if (form) {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                let ok = true;
+                form.querySelectorAll('[required]').forEach(el => {
+                    const msg = el.parentElement.querySelector('.error');
+                    if (msg) msg.textContent = '';
+                    if (!el.checkValidity()) {
+                        ok = false;
+                        if (msg) msg.textContent = 'Campo obrigatório ou inválido.';
+                    }
+                });
+                if (ok) {
+                    form.reset();
+                    form.querySelector('.form-success').hidden = false;
+                    setTimeout(() => form.querySelector('.form-success').hidden = true, 4000);
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
